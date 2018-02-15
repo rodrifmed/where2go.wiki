@@ -2,5 +2,6 @@ Welcome to the where2go wiki!
 
 # Links
 * [https://www.coursera.org/learn/cryptocurrency](https://www.coursera.org/learn/cryptocurrency)
+* [https://www.edx.org/course/blockchain-business-introduction-linuxfoundationx-lfs171x](https://www.edx.org/course/blockchain-business-introduction-linuxfoundationx-lfs171x)
 * [https://www.amazon.com/Clean-Architecture-Craftsmans-Software-Structure/dp/0134494164](https://www.amazon.com/Clean-Architecture-Craftsmans-Software-Structure/dp/0134494164)
 * [https://www.amazon.com/Effective-Java-3rd-Joshua-Bloch/dp/0134685997/ref=sr_1_1?s=books&ie=UTF8&qid=1518473961&sr=1-1&keywords=effective+java](https://www.amazon.com/Effective-Java-3rd-Joshua-Bloch/dp/0134685997/ref=sr_1_1?s=books&ie=UTF8&qid=1518473961&sr=1-1&keywords=effective+java)
