@@ -1,9 +1,22 @@
 Welcome to the where2go wiki!
 
 # Links
-* [https://anders.com/blockchain/](https://anders.com/blockchain/)
-* [https://www.coursera.org/learn/cryptocurrency](https://www.coursera.org/learn/cryptocurrency)
-* [https://www.edx.org/course/blockchain-business-introduction-linuxfoundationx-lfs171x](https://www.edx.org/course/blockchain-business-introduction-linuxfoundationx-lfs171x)
-* [https://github.com/bitcoin](https://github.com/bitcoin)
-* [https://www.amazon.com/Clean-Architecture-Craftsmans-Software-Structure/dp/0134494164](https://www.amazon.com/Clean-Architecture-Craftsmans-Software-Structure/dp/0134494164)
-* [https://www.amazon.com/Effective-Java-3rd-Joshua-Bloch/dp/0134685997/ref=sr_1_1?s=books&ie=UTF8&qid=1518473961&sr=1-1&keywords=effective+java](https://www.amazon.com/Effective-Java-3rd-Joshua-Bloch/dp/0134685997/ref=sr_1_1?s=books&ie=UTF8&qid=1518473961&sr=1-1&keywords=effective+java)
+
+Distributed Ledgers Technology
+
+* Courses 
+  * [https://www.coursera.org/learn/cryptocurrency](https://www.coursera.org/learn/cryptocurrency)
+  * [https://www.edx.org/course/blockchain-business-introduction-linuxfoundationx-lfs171x](https://www.edx.org/course/blockchain-business-introduction-linuxfoundationx-lfs171x)
+  * [https://www.udemy.com/ethereum-and-solidity-the-complete-developers-guide](https://www.udemy.com/ethereum-and-solidity-the-complete-developers-guide)
+
+* Other
+  * [https://anders.com/blockchain/](https://anders.com/blockchain/)
+  * [https://github.com/bitcoin](https://github.com/bitcoin)
+
+Software Engineering 
+
+* Architecture
+  * [https://www.amazon.com/Clean-Architecture-Craftsmans-Software-Structure/dp/0134494164](https://www.amazon.com/Clean-Architecture-Craftsmans-Software-Structure/dp/0134494164)
+
+* Good practices
+  * [https://www.amazon.com/Effective-Java-3rd-Joshua-Bloch/dp/0134685997/ref=sr_1_1?s=books&ie=UTF8&qid=1518473961&sr=1-1&keywords=effective+java](https://www.amazon.com/Effective-Java-3rd-Joshua-Bloch/dp/0134685997/ref=sr_1_1?s=books&ie=UTF8&qid=1518473961&sr=1-1&keywords=effective+java)
