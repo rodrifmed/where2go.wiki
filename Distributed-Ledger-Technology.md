@@ -1,4 +1,3 @@
-### Distributed Ledgers Technology
 
 * Courses 
 
