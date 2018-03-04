@@ -4,7 +4,6 @@ Welcome to the where2go wiki!
 
 * [Distributed Ledger Technology](Distributed Ledger Technology)
 
-
 * [Articles](Articles)
 
 * Other
