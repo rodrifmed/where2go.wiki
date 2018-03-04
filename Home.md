@@ -31,3 +31,4 @@ Welcome to the where2go wiki!
 * Porn addiction
 
   * https://www.thegospelcoalition.org/article/9-things-you-should-know-about-pornography-and-the-brain/
+  * https://www.forbes.com/sites/julieruvolo/2011/09/07/how-much-of-the-internet-is-actually-for-porn/#2fb447535d16
