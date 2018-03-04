@@ -6,11 +6,6 @@ Welcome to the where2go wiki!
 
 * [Articles](Articles)
 
-* Other
-
-  * [https://anders.com/blockchain/](https://anders.com/blockchain/)
-  * [https://github.com/bitcoin](https://github.com/bitcoin)
-
 ### Software Engineering 
 
 * Architecture
