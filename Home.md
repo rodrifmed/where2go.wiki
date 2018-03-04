@@ -9,6 +9,9 @@ Welcome to the where2go wiki!
   * [https://www.edx.org/course/blockchain-business-introduction-linuxfoundationx-lfs171x](https://www.edx.org/course/blockchain-business-introduction-linuxfoundationx-lfs171x)
   * [https://www.udemy.com/ethereum-and-solidity-the-complete-developers-guide](https://www.udemy.com/ethereum-and-solidity-the-complete-developers-guide)
 
+* Articles
+  * [https://www.anf.es/pdf/Haber_Stornetta.pdf](https://www.anf.es/pdf/Haber_Stornetta.pdf)
+
 * Other
   * [https://anders.com/blockchain/](https://anders.com/blockchain/)
   * [https://github.com/bitcoin](https://github.com/bitcoin)
