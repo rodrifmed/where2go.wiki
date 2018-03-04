@@ -32,3 +32,7 @@ Welcome to the where2go wiki!
 
   * https://www.thegospelcoalition.org/article/9-things-you-should-know-about-pornography-and-the-brain/
   * https://www.forbes.com/sites/julieruvolo/2011/09/07/how-much-of-the-internet-is-actually-for-porn/#2fb447535d16
+
+### Politics
+
+  * https://www.amazon.com/Listening-Society-Metamodern-Politics-Guides/dp/8799973901/ref=sr_1_1?ie=UTF8&qid=1520185515&sr=8-1&keywords=listening+society
