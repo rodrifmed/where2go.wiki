@@ -1,3 +1,3 @@
 * Articles
 
-  * [https://www.anf.es/pdf/Haber_Stornetta.pdf](https://www.anf.es/pdf/Haber_Stornetta.pdf)
+  * [How to Time-Stamp a Digital Document](https://www.anf.es/pdf/Haber_Stornetta.pdf)
