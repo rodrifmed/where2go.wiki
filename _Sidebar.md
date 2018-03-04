@@ -1,5 +1,5 @@
 - [[Home|Home]]
-- Distributed Ledger Technology
+
 - Articles
     - [[White Papers|white_articles]]
     - [[Old School|old_articles]]
