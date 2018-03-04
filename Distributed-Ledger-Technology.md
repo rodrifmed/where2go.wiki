@@ -1,9 +1,9 @@
 
 * Courses 
 
-  * [https://www.coursera.org/learn/cryptocurrency](https://www.coursera.org/learn/cryptocurrency)
-  * [https://www.edx.org/course/blockchain-business-introduction-linuxfoundationx-lfs171x](https://www.edx.org/course/blockchain-business-introduction-linuxfoundationx-lfs171x)
-  * [https://www.udemy.com/ethereum-and-solidity-the-complete-developers-guide](https://www.udemy.com/ethereum-and-solidity-the-complete-developers-guide)
+  * [Bitcoin and Cryptocurrency Technologies](https://www.coursera.org/learn/cryptocurrency)
+  * [Blockchain for Business - An Introduction to Hyperledger Technologies](https://www.edx.org/course/blockchain-business-introduction-linuxfoundationx-lfs171x)
+  * [Ethereum and Solidity: The Complete Developer's Guide](https://www.udemy.com/ethereum-and-solidity-the-complete-developers-guide)
 
 * Other
 
