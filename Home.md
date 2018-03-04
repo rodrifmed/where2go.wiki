@@ -24,5 +24,10 @@ Welcome to the where2go wiki!
 ### Health
 
 * Nutrition
+
   * https://www.tandfonline.com/doi/full/10.1080/10408398.2014.967385
   * https://www.amazon.com/China-Study-Revised-Expanded-Comprehensive/dp/B01MYXN06I/ref=sr_1_2?ie=UTF8&qid=1519934343&sr=8-2&keywords=china+study
+
+* Porn addiction
+
+  * https://www.thegospelcoalition.org/article/9-things-you-should-know-about-pornography-and-the-brain/
