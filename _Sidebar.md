@@ -2,4 +2,4 @@
 
 - Articles
     - [[White Papers|white_articles]]
-    - [[Old School|old_articles]]
+    - [[Old School|Old-school]]
