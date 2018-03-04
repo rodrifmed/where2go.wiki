@@ -1,3 +1,7 @@
 * Articles
 
-  * [How to Time-Stamp a Digital Document](https://www.anf.es/pdf/Haber_Stornetta.pdf)
+  * White papers
+
+  * Old school
+
+    * [How to Time-Stamp a Digital Document](https://www.anf.es/pdf/Haber_Stornetta.pdf)
