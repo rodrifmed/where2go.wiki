@@ -2,13 +2,7 @@ Welcome to the where2go wiki!
 
 # Links
 
-### Distributed Ledgers Technology
 
-* Courses 
-
-  * [https://www.coursera.org/learn/cryptocurrency](https://www.coursera.org/learn/cryptocurrency)
-  * [https://www.edx.org/course/blockchain-business-introduction-linuxfoundationx-lfs171x](https://www.edx.org/course/blockchain-business-introduction-linuxfoundationx-lfs171x)
-  * [https://www.udemy.com/ethereum-and-solidity-the-complete-developers-guide](https://www.udemy.com/ethereum-and-solidity-the-complete-developers-guide)
 
 * [Articles](Articles)
 
