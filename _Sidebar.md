@@ -8,5 +8,3 @@
 
   * [Politics](Politics)
 
-  * [Articles](Articles)
-
