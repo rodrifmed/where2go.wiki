@@ -9,5 +9,3 @@ Welcome to the where2go wiki!
 * [Health](Health)
 
 * [Politics](Politics)
-
-* [Articles](Articles)
