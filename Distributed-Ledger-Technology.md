@@ -6,7 +6,8 @@
   * [Ethereum and Solidity: The Complete Developer's Guide](https://www.udemy.com/ethereum-and-solidity-the-complete-developers-guide)
 
 * Articles
-  * [How to Time-Stamp a Digital Document](How to Time-Stamp a Digital Document)
+
+  * [How to Time-Stamp a Digital Document](https://www.anf.es/pdf/Haber_Stornetta.pdf)
 
 * Other
 
