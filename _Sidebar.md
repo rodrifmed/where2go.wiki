@@ -1,4 +1,12 @@
-- [[Home|Home]]
+* [[Home|Home]]
 
-- [Articles](Articles)
+  * [Distributed Ledger Technology](Distributed-Ledger-Technology)
+
+  * [Software Engineering](Software-Engineering)
+
+  * [Health](Health)
+
+  * [Politics](Politics)
+
+  * [Articles](Articles)
 
