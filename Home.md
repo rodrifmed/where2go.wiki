@@ -6,6 +6,10 @@ Welcome to the where2go wiki!
 
 * [Software Engineering](Software-Engineering)
 
+* [Concepts](Concepts)
+
 * [Health](Health)
 
 * [Politics](Politics)
+
+
